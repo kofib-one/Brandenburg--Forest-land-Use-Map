@@ -41,3 +41,10 @@ Future development could incorporate satellite imagery, land-cover change detect
 Application
 
 This project demonstrates the potential of GIS-based analysis to support sustainable forestry, environmental assessment and climate-related decision-making.
+---
+
+## Project Map
+
+![Brandenburg Forest and Farmland Land-Use Map](<Landuse%20%20in%20Protected%20Area,%20Brandenburg.png>)
+
+*Geospatial visualisation of forest and agricultural land within protected areas in Brandenburg, Germany.*
